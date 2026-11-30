@@ -1,0 +1,12 @@
+# Build output
+bin/
+*.class
+
+# Local database (created at runtime)
+*.db
+
+# Eclipse / macOS
+.classpath
+.project
+.settings/
+.DS_Store
